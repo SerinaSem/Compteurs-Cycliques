@@ -1,0 +1,4 @@
+interface Compteur {
+    boolean inc();
+}
+
